@@ -19,9 +19,9 @@ const shortUrlSchema = new mongoose.Schema({
     users: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'User',
-        required: true
+        //required: true
     }
 });
 
-const ShortUrl = mongoose.model('ShortUrl', shortUrlSchema);
-export default ShortUrl;
+const shortUrl = mongoose.model('shortUrl', shortUrlSchema);
+export default shortUrl;
